@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="University Student Activity Management Portal">
+    <title>CampusConnect - Student Activity Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>CampusConnect</h1>
+        <p>University Student Activity Management Portal</p>
+
+        <!-- Navigation Bar -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#register">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Welcome Section -->
+        <section id="home">
+            <h2>Welcome to CampusConnect</h2>
+            <p>
+                Discover exciting university events,
+                explore activities and participate
+                in amazing campus experiences.
+            </p>
+            <a href="#events">Explore Events</a>
+        </section>
+
+        <!-- Upcoming Events -->
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <article class="event-card">
+                <h3>Technical Fest</h3>
+                <p>Date: 15 December 2026</p>
+                <p>Explore technology, coding and innovation.</p>
+            </article>
+
+            <article class="event-card">
+                <h3>Cultural Fest</h3>
+                <p>Date: 20 December 2026</p>
+                <p>Celebrate music, dance and creativity.</p>
+            </article>
+
+            <article class="event-card">
+                <h3>Sports Meet</h3>
+                <p>Date: 25 December 2026</p>
+                <p>Participate in exciting sports competitions.</p>
+            </article>
+        </section>
+
+        <!-- Student Activities -->
+        <section id="activities">
+            <h2>Student Activities</h2>
+
+            <!-- Technical Activities -->
+            <article class="activity-category">
+                <h3>Technical Events</h3>
+
+                <ul>
+                    <li>Hackathons</li>
+                    <li>Workshops</li>
+                    <li>Coding Competitions</li>
+                    <li>Other Technical Events</li>
+                </ul>
+            </article>
+
+            <!-- Non-Technical Activities -->
+            <article class="activity-category">
+                <h3>Non-Technical Events</h3>
+
+                <ul>
+                    <li>Dance</li>
+                    <li>Music</li>
+                    <li>Photography</li>
+                    <li>Games</li>
+                    <li>Arts</li>
+                    <li>Cultural Programs</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Student Registration -->
+        <section id="register">
+            <h2>Student Event Registration</h2>
+
+            <form id="registrationForm">
+
+                <div>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname"
+                        name="fullname" required>
+                </div>
+
+                <div>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email"
+                        name="email" required>
+                </div>
+
+                <div>
+                    <label for="rollno">Roll Number:</label>
+                    <input type="text" id="rollno"
+                        name="rollno" required>
+                </div>
+
+                <div>
+                    <label for="department">Department:</label>
+
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option value="CSE">Computer Science</option>
+                        <option value="ECE">Electronics</option>
+                        <option value="EEE">Electrical</option>
+                        <option value="MECH">Mechanical</option>
+                        <option value="CIVIL">Civil</option>
+                    </select>
+                </div>
+
+                <!-- Year of Study -->
+                <fieldset>
+                    <legend>Year of Study:</legend>
+
+                    <label>
+                        <input type="radio" name="year"
+                            value="1st Year" required>
+                        1st Year
+                    </label>
+
+                    <label>
+                        <input type="radio" name="year"
+                            value="2nd Year">
+                        2nd Year
+                    </label>
+
+                    <label>
+                        <input type="radio" name="year"
+                            value="3rd Year">
+                        3rd Year
+                    </label>
+
+                    <label>
+                        <input type="radio" name="year"
+                            value="4th Year">
+                        4th Year
+                    </label>
+                </fieldset>
+
+                <!-- Technical Interests -->
+                <fieldset>
+                    <legend>Select Your Technical Interests:</legend>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Hackathons">
+                        Hackathons
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Workshops">
+                        Workshops
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Coding Competitions">
+                        Coding Competitions
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Other Technical Events">
+                        Other Technical Events
+                    </label>
+                </fieldset>
+
+                <!-- Non-Technical Interests -->
+                <fieldset>
+                    <legend>Select Your Non-Technical Interests:</legend>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Dance">
+                        Dance
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Music">
+                        Music
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Photography">
+                        Photography
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Games">
+                        Games
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Arts">
+                        Arts
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="interests"
+                            value="Cultural Programs">
+                        Cultural Programs
+                    </label>
+                </fieldset>
+
+                <!-- Additional Information -->
+                <div>
+                    <label for="message">
+                        Additional Information:
+                    </label>
+
+                    <textarea id="message" name="message"
+                        rows="4"></textarea>
+                </div>
+
+                <button type="submit">Register Now</button>
+
+                <p id="formMessage" role="status"
+                    aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <!-- Additional Information -->
+        <aside>
+            <h2>Important Notice</h2>
+            <p>
+                Students should register before
+                the event registration deadline.
+            </p>
+        </aside>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 CampusConnect |
+            University Student Portal
+        </p>
+    </footer>
+
+</body>
+</html>
